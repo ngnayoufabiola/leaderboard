@@ -1,0 +1,99 @@
+/* styles.css */
+
+/* Body and container */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f2f5;
+  margin: 0;
+  padding: 20px;
+}
+/* Root layout */
+#root {
+  max-width: 700px;
+  margin: 40px auto;
+  background-color: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Two-column layout */
+.leaderboard-container {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start; /* prevents form from stretching */
+}
+
+/* Left column */
+.scores-column {
+  flex: 1;
+}
+
+/* Scrollable leaderboard list */
+.leaderboard-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+
+  /* IMPORTANT: enables scroll */
+  height: 300px;          /* fixed height */
+  overflow-y: auto;       /* vertical scroll */
+  overflow-x: hidden;
+}
+
+/* Scrollbar styling (optional, modern look) */
+.leaderboard-list::-webkit-scrollbar {
+  width: 8px;
+}
+
+.leaderboard-list::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.leaderboard-list::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+.leaderboard-list::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* List items */
+.leaderboard-list li {
+  padding: 8px 12px;
+}
+
+.leaderboard-list li:nth-child(even) {
+  background-color: #f5f5f5;
+}
+
+/* Right column form (remains fixed) */
+.form-column {
+  flex: 1;
+}
+
+/* Inputs */
+.form-column input {
+  display: block;
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  
+}
+
+/* Button */
+.form-column button {
+  padding: 8px 15px;
+  border: 1px solid #333;
+  background: #fff;
+  cursor: pointer;
+}
+
+.form-column button:hover {
+  background: #eee;
+}
